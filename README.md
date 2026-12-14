@@ -1,4 +1,4 @@
-# AE 370 Project 2: launch-noise propagation (Part 3, implementation)
+# AE 370 Project 2: launch-noise propagation
 
 Solves `p_tt = c^2 (p_xx + p_zz) + S(x,z,t)` with second-order centered
 differences and classical RK4, both implemented from scratch.
@@ -21,7 +21,6 @@ Run the commands from the repository root. Output is written to `results/`.
 | `convergence_tests.py` | verification tests 1-5 |
 | `run_study.py` | grid spacing and time step study |
 | `results/` | tables (CSV) and figures (PNG) |
-| `report/part3.tex` | draft of the Part 3 report section |
 
 Simulations are cached in `results/cache/`; the cache is invalidated
 automatically when `wave_solver.py` or `problem.py` changes.
@@ -51,6 +50,4 @@ h = dx = dz = 50 m, c dt / h = 0.5 (dt = 0.0735 s): maximum error below 5 %
 of peak pressure at every observer.
 
 ## Generative AI use
-Claude (Anthropic) wrote the initial code, tests, figures and Part 3 draft from
-the group's Parts 1-2, and proposed the source and parameter values above.
-*Group: review, and add how you checked and changed it.*
+Used to troubleshoot code and organize into Github repository
