@@ -32,7 +32,7 @@ automatically when `wave_solver.py` or `problem.py` changes.
 
 ![Observer pressure histories](observer_histories.png)
 
-## Modelling assumptions (not fixed by Parts 1-2: group should confirm)
+## Modelling assumptions
 | Quantity | Value |
 |---|---|
 | sound speed c | 340 m/s |
