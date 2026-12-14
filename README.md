@@ -26,11 +26,11 @@ Simulations are cached in `results/cache/`; the cache is invalidated
 automatically when `wave_solver.py` or `problem.py` changes.
 
 ## Results
-![Convergence in space, time and energy](results/convergence.png)
+![Convergence in space, time and energy](convergence.png)
 
-![Error against grid spacing](results/error_vs_h.png)
+![Error against grid spacing](error_vs_h.png)
 
-![Observer pressure histories](results/observer_histories.png)
+![Observer pressure histories](observer_histories.png)
 
 ## Modelling assumptions (not fixed by Parts 1-2: group should confirm)
 | Quantity | Value |
